@@ -1,0 +1,142 @@
+/* ブラウザで設定されているスタイルのリセット・共通設定 */
+/* 消さないでください */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+li,
+form,
+input,
+textarea,
+select,
+button {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+.container {
+  display: flex;
+  height: 100vh;
+}
+aside {
+  width: 256px;
+  flex-shrink: 0;
+  background-color: #f5f5f5;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* 「.header」から「header」に変更 */
+header {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0; /* 「solid」を追加すると線が見えるようになります */
+}
+
+
+/* スタイルのリセット終了 */
+
+/* サイドバーとメインコンテンツを包むための要素のスタイルを書いてください */
+.aside {
+  /* 幅を 256px に設定 */
+  width: 256px;
+  /* 横幅が縮小されないように設定 */
+  flex-shrink: 0;
+  /* 背景色を設定 */
+  background-color: #f5f5f5;
+  /* 右側にボーダーを設定 */
+  border-right: 1px solid #e0e0e0;
+  /* 縦方向に子要素を並べる設定 */
+  display: flex;
+  flex-direction: column;
+  /* 高さを 100% に設定 */
+  height: 100%;
+}
+.header {
+  padding: 20px;
+border-bottom: 1px #e0e0e0;
+}
+/* サイドバー内のリンク（Home）のスタイル */
+aside header a {
+  /* フォントサイズを 1.25rem に設定 */
+  font-size: 1.25rem;
+  /* フォントの太さを 600 に設定 */
+  font-weight: 600;
+  /* 文字色を設定 */
+  color: #4f7cac;
+  /* 横並びにして、アイコンと文字の上下を中央揃えにする */
+  display: flex;
+  align-items: center;
+  /* アイコンとテキストの間隔を 8px に設定 */
+  gap: 8px;
+  /* リンクの下線を削除 */
+  text-decoration: none;
+}
+
+/* サイドバーに関連するスタイルを書いてください */
+
+
+/* メインコンテンツに関連するスタイルを書いてください */
+ main {
+ flex: 1;
+ } 
+ main header {
+  background-color: #ffffff;
+  padding: 30px;
+  border-bottom: 1px #e0e0e0;
+  text-align: center;
+ }
+.profile-icon 
+{
+ width: 96px;
+ height: 96px;
+ background-color: #4f7cac;
+ border-radius: 50%;
+ display: flex;
+ justify-content: center; /* 左右中央 */
+  align-items: center;     /* 上下中央 */
+  margin: 0 auto 24px;    /* 上0, 左右auto, 下24px */
+ } 
+ .profile-icon span {
+  font-size: 2.5rem;  
+  color: #ffffff;  
+ }
+/* タイトル (h1) */
+main h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2f2f2f;
+  margin-bottom: 8px;
+}
+
+/* サブタイトル (p) */
+.subtitle {
+  font-size: 1.125rem;
+  color: #757575;
+  margin-bottom: 24px;
+}
+
+/* メッセージを表示する要素 (message-container) */
+.message-container {
+  max-width: 672px;
+  margin: 0 auto; /* 左右中央揃え */
+  padding: 32px;
+  color: #757575;
+}
+
+/* メッセージの段落 (p) */
+.message-container p {
+  margin-bottom: 16px;
+}
